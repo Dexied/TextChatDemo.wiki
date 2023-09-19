@@ -64,7 +64,7 @@ ExecuteTextChatCommandInPrivate - is called locally if the player has entered a 
 
 ![line](https://github.com/Dexied/TextChatDemo/assets/33525453/d0f79705-c2dc-484d-90d5-fde884c43d1d)
 
-ExecuteTextChatCommandInChannel - Also called locally, works the same as the previous function, only for channels!
+ExecuteTextChatCommandInChannel - Also called locally, works the same as the previous function, only for channels! In the example below, I show how to make a "clear" command that will clear the chat in the current channel locally!
 
 ![image](https://github.com/Dexied/TextChatDemo/assets/33525453/f11f7c43-ce39-4a31-9edb-4517e6d32e81)
 
