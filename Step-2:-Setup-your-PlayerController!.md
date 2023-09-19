@@ -55,3 +55,19 @@ HasChannelMessageAccess - specify whether the player can read messages in the ch
 GetTextChatComponent - specify here the TextChatComponent we added earlier!
 
 ![image](https://github.com/Dexied/TextChatDemo/assets/33525453/e8f91f28-69a3-45bc-9536-754d5df4106c)
+
+![line](https://github.com/Dexied/TextChatDemo/assets/33525453/d0f79705-c2dc-484d-90d5-fde884c43d1d)
+
+ExecuteTextChatCommandInPrivate - is called locally if the player has entered a command in private chat. If ReturnValue is set to False, the message will be sent to the other user, so if you want to ensure that after your command has been executed and the other user does not receive the message (e.g. "/clear"), then specify True in ReturnValue!
+
+![image](https://github.com/Dexied/TextChatDemo/assets/33525453/35b96915-4d78-469e-9b1a-f3a3abb89871)
+
+![line](https://github.com/Dexied/TextChatDemo/assets/33525453/d0f79705-c2dc-484d-90d5-fde884c43d1d)
+
+ExecuteTextChatCommandInChannel - Also called locally, works the same as the previous function, only for channels!
+
+![image](https://github.com/Dexied/TextChatDemo/assets/33525453/f11f7c43-ce39-4a31-9edb-4517e6d32e81)
+
+![image](https://github.com/Dexied/TextChatDemo/assets/33525453/caa0a4a1-5b80-473e-a4fa-c7f121ad2b7d)
+
+![line](https://github.com/Dexied/TextChatDemo/assets/33525453/d0f79705-c2dc-484d-90d5-fde884c43d1d)
