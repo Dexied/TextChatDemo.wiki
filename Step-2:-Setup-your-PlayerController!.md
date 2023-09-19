@@ -52,3 +52,6 @@ HasChannelMessageAccess - specify whether the player can read messages in the ch
 
 ![line](https://github.com/Dexied/TextChatDemo/assets/33525453/d0f79705-c2dc-484d-90d5-fde884c43d1d)
 
+GetTextChatComponent - specify here the TextChatComponent we added earlier!
+
+![image](https://github.com/Dexied/TextChatDemo/assets/33525453/e8f91f28-69a3-45bc-9536-754d5df4106c)
