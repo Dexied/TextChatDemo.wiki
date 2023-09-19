@@ -26,5 +26,29 @@ Now on the right side of the "Details" panel, click Add and add the "TextChatInt
 
 ![image](https://github.com/Dexied/TextChatDemo/assets/33525453/b50efee4-9919-43f6-b216-0b1d14a46599)
 
+![line](https://github.com/Dexied/TextChatDemo/assets/33525453/d0f79705-c2dc-484d-90d5-fde884c43d1d)
 
+On the left side of the "Interfaces" panel, you'll see the features you'll need to fill in! 
+
+![image](https://github.com/Dexied/TextChatDemo/assets/33525453/49edd68a-43fc-4189-b5cd-3c3acfc094e7)
+
+![line](https://github.com/Dexied/TextChatDemo/assets/33525453/d0f79705-c2dc-484d-90d5-fde884c43d1d)
+
+HasPrivateMessageAccess - specify whether the player has access to private messages from another user!
+
+![image](https://github.com/Dexied/TextChatDemo/assets/33525453/8913aaaa-26c1-4f64-8db9-e26c07e62114)
+
+![line](https://github.com/Dexied/TextChatDemo/assets/33525453/d0f79705-c2dc-484d-90d5-fde884c43d1d)
+
+HasChannelWriteAccess - specify if a player can write in the chat channel!
+
+![image](https://github.com/Dexied/TextChatDemo/assets/33525453/5582f941-6335-4aa0-acfd-18f4de8ef098)
+
+![line](https://github.com/Dexied/TextChatDemo/assets/33525453/d0f79705-c2dc-484d-90d5-fde884c43d1d)
+
+HasChannelMessageAccess - specify whether the player can read messages in the channel. In the example, I have shown how to make a player receive messages in the Team channel only from players who are in the same team!
+
+![image](https://github.com/Dexied/TextChatDemo/assets/33525453/ecd4cb3f-8530-418d-b858-42c6d55118d5)
+
+![line](https://github.com/Dexied/TextChatDemo/assets/33525453/d0f79705-c2dc-484d-90d5-fde884c43d1d)
 
